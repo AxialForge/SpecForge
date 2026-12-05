@@ -1,18 +1,16 @@
 # SpecForge
 
-Forge a spec sheet from any PC.
+<img src="docs/images/icon.png" width="96" align="right" alt="SpecForge icon">
 
-SpecForge is a Windows desktop app that reads a computer's hardware and
-software, shows it on a clean dashboard, and exports it as CSV, JSON or plain
-text. The export is built to be pasted into an AI assistant (ChatGPT, Claude,
-Gemini) so it can write an eBay or marketplace listing for you, or filed away
-as an audit record of what a machine contained on a given date.
+SpecForge is **a Windows desktop app that reads a computer's hardware and software**, shows it on a clean dashboard, and exports it as CSV, JSON or plain text. The export is built to be pasted into an AI assistant (ChatGPT, Claude, Gemini) so it can write an eBay or marketplace listing for you, or filed away as an audit record of what a machine contained on a given date.
+
+**[Website](https://axialforge.github.io/SpecForge/)** · **[Download the latest version](https://github.com/AxialForge/SpecForge/releases/latest)** · [Releases](https://github.com/AxialForge/SpecForge/releases)
+
+![Benchmark tab](docs/images/benchmark.png)
 
 It deliberately isn't a monitoring suite or an overclocking tool. The live
 monitor and benchmark tabs exist so a listing can say "runs cool, scores X",
 not to replace HWiNFO or Cinebench.
-
-![SpecForge dashboard](docs/screenshots/dashboard.png)
 
 ## Screenshots
 
