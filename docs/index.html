@@ -1,126 +1,153 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>SpecForge</title>
-    <meta name="description" content="Scan a Windows PC's hardware and software and export the specs for AI-written marketplace listings or audits." />
-    <style>
-      :root {
-        --bg: #0f1115;
-        --panel: #171a21;
-        --fg: #e7e9ee;
-        --muted: #9aa3b2;
-        --accent: #3b74f0;
-        --border: #262b35;
-      }
-      @media (prefers-color-scheme: light) {
-        :root {
-          --bg: #ffffff;
-          --panel: #f5f6f8;
-          --fg: #14171d;
-          --muted: #5a6472;
-          --accent: #1e50e5;
-          --border: #e0e3e9;
-        }
-      }
-      * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        padding: 4rem 1.25rem;
-        background: var(--bg);
-        color: var(--fg);
-        font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
-      }
-      main { max-width: 46rem; margin: 0 auto; }
-      h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 0.5rem; letter-spacing: -0.02em; }
-      .tagline { color: var(--muted); font-size: 1.15rem; margin: 0 0 2.5rem; }
-      h2 { font-size: 1.15rem; margin: 2.5rem 0 0.75rem; }
-      .cta {
-        display: inline-block;
-        background: var(--accent);
-        color: #fff;
-        text-decoration: none;
-        font-weight: 600;
-        padding: 0.7rem 1.4rem;
-        border-radius: 8px;
-      }
-      .cta:hover { filter: brightness(1.1); }
-      .secondary { color: var(--muted); margin-left: 1rem; }
-      ul { padding-left: 1.2rem; }
-      li { margin: 0.4rem 0; }
-      pre {
-        background: var(--panel);
-        border: 1px solid var(--border);
-        border-radius: 8px;
-        padding: 1rem;
-        overflow-x: auto;
-      }
-      footer {
-        margin-top: 4rem;
-        padding-top: 1.5rem;
-        border-top: 1px solid var(--border);
-        color: var(--muted);
-        font-size: 0.9rem;
-      }
-      a { color: var(--accent); }
-    </style>
-  </head>
-  <body>
-    <main>
-      <h1>SpecForge</h1>
-      <p class="tagline">Forge a spec sheet from any PC.</p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpecForge: forge a spec sheet from any PC</title>
+<meta name="description" content="SpecForge is a free, open-source Windows app that reads a PC&#x27;s hardware and software and exports a clean spec sheet as CSV, JSON or text, ready to paste into an AI assistant for a marketplace listing or to keep as an audit record.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="assets/site.css?v=0.1.1">
+</head>
+<body>
 
-      <p>
-        <a class="cta" href="https://github.com/AxialForge/SpecForge/releases/latest">Download</a>
-        <a class="secondary" href="https://github.com/AxialForge/SpecForge">Source on GitHub</a>
-      </p>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="./"><img src="images/icon.png" alt="">SpecForge</a>
+    <nav aria-label="Site">
+      <a href="#features">Features</a>
+      <a href="#how" class="opt">How it works</a>
+      <a href="#install">Install</a>
+      <a href="releases.html">Releases</a>
+      <a href="https://github.com/AxialForge/SpecForge">GitHub</a>
+    </nav>
+  </div>
+</header>
 
-      <p>
-        SpecForge reads a Windows PC's hardware and software, shows it on one
-        dashboard, and exports it as CSV, JSON or plain text. Paste the export
-        into ChatGPT, Claude or Gemini and it can write your eBay or marketplace
-        listing for you, or keep the file as an audit record of exactly what the
-        machine contained on that date. Nothing is uploaded anywhere.
-      </p>
+<main>
 
-      <img src="screenshots/dashboard.png" alt="SpecForge dashboard" style="width:100%;border-radius:12px;border:1px solid var(--border);margin:1rem 0" />
-
-      <h2>What it does</h2>
-      <ul>
-        <li>Full hardware scan: CPU, every RAM module, GPUs, displays (native resolution), drives with health, volumes, network, battery, USB, audio, TPM and Secure Boot.</li>
-        <li>Software scan: Windows edition/version/activation, security status, installed programs, recent updates, startup programs.</li>
-        <li>Export as tall or wide CSV, JSON and text, with an optional "write me a listing" prompt, or copy straight to the clipboard.</li>
-        <li>Private data (serials, product key, MAC/IP, hostname, user) is excluded from exports unless you switch it on for an audit.</li>
-        <li>Live monitor and benchmark tabs, each with their own export, so a listing can say how the machine actually runs.</li>
-        <li>Scan history, dark and light themes, silent updates from GitHub Releases.</li>
-      </ul>
-
-      <h2>Screenshots</h2>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem">
-        <img src="screenshots/hardware.png" alt="Hardware page" style="width:100%;border-radius:10px;border:1px solid var(--border)" />
-        <img src="screenshots/software.png" alt="Software page" style="width:100%;border-radius:10px;border:1px solid var(--border)" />
-        <img src="screenshots/live-monitor.png" alt="Live monitor" style="width:100%;border-radius:10px;border:1px solid var(--border)" />
-        <img src="screenshots/benchmark.png" alt="Benchmark" style="width:100%;border-radius:10px;border:1px solid var(--border)" />
-        <img src="screenshots/export.png" alt="Export page" style="width:100%;border-radius:10px;border:1px solid var(--border)" />
-        <img src="screenshots/settings.png" alt="Settings" style="width:100%;border-radius:10px;border:1px solid var(--border)" />
+<section class="hero">
+  <div class="in">
+    <div>
+      <h1>Forge a spec sheet from any PC.</h1>
+      <p class="lede">SpecForge reads a computer's hardware and software, shows it on a clean dashboard, and exports it as CSV, JSON or plain text. Paste the export into ChatGPT, Claude or Gemini and get an eBay or marketplace listing, or file it away as a record of what a machine contained on a given date.</p>
+      <div class="cta">
+        <a class="btn pri" href="https://github.com/AxialForge/SpecForge/releases/latest">Download for Windows</a>
+        <a class="btn ghost" href="#install">How to install</a>
       </div>
+      <p class="meta">Free and open source (MIT) · Windows 11 · <a href="releases.html" style="color:#fff">All versions</a></p>
+    </div>
+    <img class="heroicon" src="images/hero-icon.png" alt="SpecForge icon">
+  </div>
+</section>
 
-      <h2>Requirements</h2>
-      <ul>
-        <li>Windows 11 (Windows 10 untested, planned). No admin needed; a one-click "Relaunch as admin" unlocks drive health, TPM and Secure Boot.</li>
-      </ul>
+<section class="band" id="features">
+  <div class="in">
+    <span class="tag">Features</span>
+    <h2>From scan to listing in a minute</h2>
+    <div class="feature">
+  <div class="text">
+    <h3>Built to paste into an AI assistant</h3>
+    <p>Tick CSV, JSON or text, then <strong>Save export files</strong> or <strong>Copy text to clipboard</strong>. With the AI prompt option on, the text starts with instructions asking for a title, a description, spec bullets and a price range, using only the facts listed.</p>
+  </div>
+  <img class="shot" src="images/export.png" alt="The Export page" loading="lazy">
+</div>
+<div class="feature flip">
+  <div class="text">
+    <h3>Benchmark and live monitor</h3>
+    <p>Run a quick CPU, memory and disk benchmark, or watch the live monitor for a minute, and export those too. They're there so a listing can say "runs cool, scores X", not to replace HWiNFO or Cinebench.</p>
+  </div>
+  <img class="shot" src="images/benchmark.png" alt="Benchmark results" loading="lazy">
+</div>
 
-      <h2>Build it yourself</h2>
-      <pre><code>git clone https://github.com/AxialForge/SpecForge.git
+  </div>
+</section>
+
+<section class="band alt" id="more">
+  <div class="in">
+    <span class="tag">What it collects</span>
+    <h2>Everything a buyer asks about</h2>
+    <div class="grid g3">
+<div class="card"><h3>System and motherboard</h3><p>Manufacturer, model, form factor; board, BIOS version and date, Secure Boot, TPM.</p></div>
+<div class="card"><h3>Processor and memory</h3><p>Model, cores and threads, clocks, cache, socket; every memory module with size, type, speed and part number.</p></div>
+<div class="card"><h3>Graphics and displays</h3><p>Every GPU with VRAM and driver; every display with native resolution, refresh rate and size.</p></div>
+<div class="card"><h3>Storage</h3><p>Every drive with capacity, type, interface, health and wear; every volume with usage.</p></div>
+<div class="card"><h3>Network and more</h3><p>Physical adapters, link speed, Wi-Fi, Bluetooth, battery, audio, USB and printers.</p></div>
+<div class="card"><h3>Software</h3><p>Windows edition, build, activation and licence channel; antivirus, firewall, BitLocker; installed programs, recent updates and startup programs.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <span class="tag">How it works</span>
+    <h2>Simple, and private by default</h2>
+    <ol class="steps">
+  <li>Click <strong>Scan this PC</strong>. About 15 seconds later the dashboard fills in.</li>
+  <li>Browse the <strong>Hardware</strong> and <strong>Software</strong> pages, or type in the filter box.</li>
+  <li>On <strong>Export</strong>, pick your formats and save the files, or copy the text for an AI assistant.</li>
+  <li>Every scan is kept under <strong>History</strong>, so you can reopen or re-export it later.</li>
+</ol>
+<div class="grid g3">
+<div class="card"><h3>Private data stays out</h3><p>Serial numbers, the Windows product key, MAC and IP addresses, and machine and user names are excluded from exports by default. Settings → Privacy turns them on, behind a warning, for audit use.</p></div>
+<div class="card"><h3>Nothing leaves the PC</h3><p>No account, no telemetry, no cloud. Exports are files on disk or the clipboard. The only network call is the update check.</p></div>
+<div class="card"><h3>Admin is optional</h3><p>A few fields (drive health counters, TPM, Secure Boot, some CPU temperatures) need administrator rights. The app runs fine without them and offers a one-click Relaunch as admin.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band alt" id="install">
+  <div class="in">
+    <span class="tag">Install</span>
+    <h2>Install</h2>
+    <div class="grid g2">
+<div>
+<h3>On Windows</h3>
+<ol class="steps">
+  <li>Download <code>specforge-&lt;version&gt;-setup.exe</code> from the <a href="https://github.com/AxialForge/SpecForge/releases/latest">latest release</a>.</li>
+  <li>Run it. It installs per-user with no admin prompt and adds Start Menu and desktop shortcuts. The build isn't code-signed, so SmartScreen may ask you to choose <em>More info → Run anyway</em>.</li>
+  <li>Click <strong>Scan this PC</strong>.</li>
+</ol>
+</div>
+<div>
+<h3>Run from source</h3>
+<pre><code>git clone https://github.com/AxialForge/SpecForge.git
 cd SpecForge
 npm install
-npm run dist</code></pre>
+npm run dev</code></pre>
+<p>Node 22 or newer. There are no native modules, so nothing needs compiling.</p>
+</div>
+</div>
 
-      <footer>
-        MIT licensed &middot; built by
-        <a href="https://github.com/AxialForge">AxialForge</a>
-      </footer>
-    </main>
-  </body>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="in">
+    <span class="tag">Questions</span>
+    <h2>Questions</h2>
+    <details><summary>Is SpecForge free?</summary><p>Yes. Free and open source under the MIT licence.</p></details>
+<details><summary>Does it send my PC's details anywhere?</summary><p>No. Everything stays on the PC until you save or copy an export yourself.</p></details>
+<details><summary>Will the export include my serial numbers or product key?</summary><p>Not unless you turn that on in Settings → Privacy. It's off by default.</p></details>
+<details><summary>Does it work on Windows 10?</summary><p>It's untested there so far. Nothing it uses is Windows 11-only, and Windows 10 support is planned.</p></details>
+<details><summary>Is it a monitoring tool?</summary><p>No. The live monitor and benchmark exist to enrich a listing, not to replace dedicated monitoring or benchmarking tools.</p></details>
+<details><summary>Where do I report a problem?</summary><p>Open an issue on <a href="https://github.com/AxialForge/SpecForge/issues">GitHub</a>.</p></details>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <span>SpecForge · MIT licence · © 2026 AxialForge</span>
+    <a href="releases.html">Releases</a>
+    <a href="https://github.com/AxialForge/SpecForge">Source code</a>
+    <a href="https://github.com/AxialForge/SpecForge/blob/main/CHANGELOG.md">Changelog</a>
+    <a href="https://github.com/AxialForge/SpecForge/issues">Report a problem</a>
+    <span class="r">This site uses no cookies, trackers or outside fonts.</span>
+  </div>
+</footer>
+</body>
 </html>
